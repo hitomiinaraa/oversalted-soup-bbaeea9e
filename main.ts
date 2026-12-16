@@ -2,6 +2,7 @@
 // this rescue lowers its concentration instead: some salty broth is
 // saved for later, unsalted bulk goes in, and acid, fat, and a touch
 // of sweetness take the harsh edge off what remains.
+// Calm steps, measured amounts, and a taste at the end carry the rescue.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const plan = `1. Ladle out one-third of the broth into a jar; freeze it as salty seasoning stock, so nothing is wasted.
